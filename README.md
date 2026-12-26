@@ -90,54 +90,6 @@ const duy = {
 
 ---
 
-<!-- ==================== GITHUB STATS ==================== -->
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=DuyNhatDev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-    alt="GitHub Stats"
-  />
-
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=DuyNhatDev&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-  />
-
-</div>
-
-<div align="center">
-
-  <img
-    width="70%"
-    src="https://streak-stats.demolab.com?user=DuyNhatDev&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-  />
-
-</div>
-
----
-
-<!-- ==================== CONTRIBUTION GRAPH ==================== -->
-
-## 📈 Contribution Graph
-
-<div align="center">
-
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=DuyNhatDev&bg_color=1a1b27&color=70a5fd&line=38bdae&point=bf91f3&area=true&hide_border=true"
-    width="100%"
-    alt="Contribution Graph"
-  />
-
-</div>
-
----
-
 <!-- ==================== CONNECT ==================== -->
 
 ## 🤝 Connect With Me
