@@ -13,13 +13,6 @@
     alt="Typing SVG"
   />
 
-  <br/>
-
-  <img
-    src="https://komarev.com/ghpvc/?username=DuyNhatDev&style=flat-square&color=0e75b6&label=PROFILE+VIEWS"
-    alt="Profile Views"
-  />
-
 </div>
 
 ---
@@ -28,37 +21,17 @@
 
 ## 👨‍💻 About Me
 
-```typescript
-const duy = {
-  name: "Nguyen Nhat Duy",
-  role: "Fullstack Developer",
-  education: "Software Engineering",
-  location: "Vietnam 🇻🇳",
-
-  interests: [
-    "Web Development",
-    "Backend Engineering",
-    "Software Architecture",
-    "Building Useful Products"
-  ],
-
-  currentFocus: [
-    "NestJS",
-    "Next.js",
-    "TypeScript",
-    "PostgreSQL"
-  ],
-
-  motto: "Learn, Build, Improve."
-};
-```
+Hi! I'm **Nguyen Nhat Duy**, a Fullstack Developer from Vietnam 🇻🇳.
 
 - 🎓 Graduated in Information Technology, specializing in Software Engineering.
-- 💻 Interested in developing fullstack web applications.
-- ⚙️ Enjoy working with both frontend and backend technologies.
-- 🌱 Continuously learning and improving software development skills.
+- 💻 Interested in building modern and scalable web applications.
+- ⚙️ Experienced in developing frontend and backend features.
+- 🌱 Currently improving my skills in **NestJS, Next.js, TypeScript, and PostgreSQL**.
+- 🚀 Passionate about learning new technologies and building useful products.
 
----
+<br/>
+
+> 💡 **Learn, Build, Improve.**
 
 <!-- ==================== TECH STACK ==================== -->
 
@@ -100,7 +73,7 @@ const duy = {
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <a href="https://www.linkedin.com/">
+  <a href="www.linkedin.com/in/nhật-duy-nguyễn-996793434">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 
