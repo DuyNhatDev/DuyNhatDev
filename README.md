@@ -73,9 +73,9 @@ Hi! I'm **Nguyen Nhat Duy**, a Fullstack Developer from Vietnam 🇻🇳.
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 
-  <a href="www.linkedin.com/in/nhật-duy-nguyễn-996793434">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+  <a href="https://www.linkedin.com/in/nh%E1%BA%ADt-duy-nguy%E1%BB%85n-996793434/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
